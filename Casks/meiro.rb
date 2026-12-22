@@ -1,6 +1,6 @@
 cask "meiro" do
-  version "0.9.6"
-  sha256 "454d89fa6716de55c8faa4ffef147e6c0a751c4ff6d2b8666a640534536fb155"
+  version "0.9.7"
+  sha256 "ac46d6676e572256c32c00a866bb0c47b987d31a933eaa923e1dd3cbcd74800c"
 
   url "https://github.com/elianiva/meiro/releases/download/desktop-v#{version}/Meiro-#{version}-macos-universal.dmg"
   name "Meiro"
